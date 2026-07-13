@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { CASES } from '../data/cases';
 import { SectionHeading } from './ui/SectionHeading';
+import { AppLink } from './ui/AppLink';
 
 export default function Cases() {
   return (
@@ -55,6 +56,7 @@ export default function Cases() {
                   <span className="case-story__source-note">
                     来源：{item.source.document} · 文件第 {item.source.filePage} 页
                   </span>
+                  <AppLink className="case-story__link" href={`/cases/${item.slug}`}>查看项目详情 →</AppLink>
                 </div>
               </motion.article>
             );

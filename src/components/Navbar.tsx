@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { NAVIGATION } from '../data/navigation';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
+import { AppLink } from './ui/AppLink';
 import logo from '../../materials/brand/数字慧道公司logo.png';
 
 export default function Navbar() {
@@ -24,13 +25,13 @@ export default function Navbar() {
 
   return (
     <header className={`museum-nav ${scrolled ? 'museum-nav--solid' : ''}`}>
-      <a href="#hero" className="brand-lockup" aria-label="数字慧道首页">
+      <AppLink href="/" className="brand-lockup" aria-label="数字慧道首页">
         <img src={logo} alt="数字慧道" />
-      </a>
+      </AppLink>
 
       <nav className="desktop-nav" aria-label="主导航">
         {NAVIGATION.map((item) => (
-          <a key={item.href} href={item.href}>{item.label}</a>
+          <AppLink key={item.href} href={item.href}>{item.label}</AppLink>
         ))}
       </nav>
 
@@ -57,9 +58,9 @@ export default function Navbar() {
       <div className={`mobile-nav ${open ? 'mobile-nav--open' : ''}`} aria-hidden={!open}>
         <span className="micro-label">EXHIBITION DIRECTORY</span>
         {NAVIGATION.map((item, index) => (
-          <a key={item.href} href={item.href} onClick={() => setOpen(false)}>
+          <AppLink key={item.href} href={item.href} onClick={() => setOpen(false)}>
             <span>{String(index + 1).padStart(2, '0')}</span>{item.label}
-          </a>
+          </AppLink>
         ))}
         <a href={experienceHref} onClick={() => setOpen(false)} className="mobile-nav-cta">
           在线体验数字人 <ArrowUpRight />

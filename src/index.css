@@ -29,6 +29,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 ::selection { background: var(--cyan); color: var(--ink-950); }
 
 .site-shell { min-height: 100vh; overflow: clip; }
+.route-loading { min-height: 70svh; display: grid; place-items: center; background: var(--ink-950); color: var(--cyan); font-size: 12px; letter-spacing: .14em; }
 .section-wrap { width: min(100% - 64px, 1500px); margin-inline: auto; position: relative; }
 .dark-section { background: var(--ink-950); color: var(--text); }
 .light-section { background: var(--wall-100); color: var(--ink-950); }
@@ -102,6 +103,26 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .hero-bottom { margin-top: clamp(38px, 7vh, 78px); display: grid; grid-template-columns: minmax(280px, 520px) auto; gap: 48px; align-items: end; }
 .hero-bottom p { margin: 0; color: var(--muted); font-size: clamp(14px, 1.2vw, 18px); font-weight: 300; line-height: 1.9; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Detail pages */
+.page-hero { min-height: min(72svh, 760px); display: flex; align-items: end; padding: 180px 0 100px; background: radial-gradient(circle at 78% 30%, rgba(72,191,216,.18), transparent 28%), linear-gradient(135deg, #05080d 30%, #0b1f2a); }
+.page-hero .micro-label { color: var(--cyan); }
+.page-hero h1 { max-width: 1050px; margin: 28px 0; font-size: clamp(52px, 8vw, 124px); font-weight: 300; letter-spacing: -.07em; line-height: .98; }
+.page-hero p { max-width: 660px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.9; }
+.page-hero__actions { margin-top: 42px; }
+.case-detail { padding: 150px 0 180px; color: var(--ink-950); }
+.case-detail__back { display: inline-block; margin-bottom: 90px; color: #107c8d; font-size: 12px; letter-spacing: .08em; }
+.case-detail__header { max-width: 980px; margin-bottom: 70px; }
+.case-detail__header .micro-label { color: #107c8d; }
+.case-detail__header h1 { margin: 22px 0; font-size: clamp(46px, 6vw, 96px); font-weight: 300; letter-spacing: -.06em; line-height: 1.05; }
+.case-detail__header p { max-width: 720px; margin: 0 0 28px; color: rgba(5,8,13,.65); font-size: 16px; line-height: 1.9; }
+.case-detail__header small { color: rgba(5,8,13,.45); font-size: 10px; letter-spacing: .08em; }
+.case-detail__main, .case-detail__grid figure { position: relative; margin: 0; overflow: hidden; background: #111; }
+.case-detail__main img { display: block; width: 100%; aspect-ratio: 16 / 9.5; object-fit: cover; }
+.case-detail__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.case-detail__grid figure { aspect-ratio: 16 / 9; }
+.case-detail__grid img { width: 100%; height: 100%; object-fit: cover; }
+.case-detail figcaption { position: absolute; left: 16px; bottom: 14px; padding: 7px 10px; background: rgba(3,7,11,.78); color: rgba(245,246,244,.74); font-size: 8px; letter-spacing: .12em; }
 .hero-scroll { position: absolute; right: 42px; bottom: 34px; z-index: 3; display: flex; align-items: center; gap: 12px; color: rgba(245,246,244,.4); font-size: 9px; letter-spacing: .18em; }
 .hero-scroll svg { width: 15px; }
 
@@ -173,6 +194,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .case-story__copy h3 { margin: 24px 0; font-size: clamp(32px, 4vw, 58px); font-weight: 300; letter-spacing: -.045em; line-height: 1.16; }
 .case-story__copy p { margin: 0; color: rgba(5,8,13,.62); font-size: 14px; line-height: 1.85; }
 .case-story__source-note { margin-top: 32px; display: block; padding-top: 12px; border-top: 1px solid var(--line-light); color: rgba(5,8,13,.44); font-size: 10px; line-height: 1.6; }
+.case-story__link { display: inline-block; margin-top: 20px; color: #107c8d; font-size: 12px; letter-spacing: .06em; }
 
 /* Platform */
 .platform-journey { position: relative; padding-bottom: 210px; overflow: hidden; isolation: isolate; }
@@ -359,6 +381,12 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
   .hero-content h1 { font-size: clamp(46px, 15vw, 72px); }
   .hero-bottom { margin-top: 34px; gap: 26px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
+  .page-hero { min-height: 620px; padding: 140px 0 72px; }
+  .page-hero h1 { font-size: 54px; }
+  .case-detail { padding: 110px 0; }
+  .case-detail__back { margin-bottom: 56px; }
+  .case-detail__header { margin-bottom: 46px; }
+  .case-detail__grid { gap: 8px; margin-top: 8px; }
   .button { width: 100%; }
   .exhibit-heading { padding-top: 100px; }
   .exhibit-heading h2 { font-size: 42px; }

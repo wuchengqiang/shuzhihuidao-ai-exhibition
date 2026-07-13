@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
+import { AppLink } from './ui/AppLink';
 
 export default function FinalCTA() {
   const experienceHref = HAS_DIGITAL_HUMAN_DEMO ? DIGITAL_HUMAN_DEMO_URL : '#digital-human';
@@ -17,7 +18,7 @@ export default function FinalCTA() {
             rel={HAS_DIGITAL_HUMAN_DEMO ? 'noopener noreferrer' : undefined}
             className="button button--line"
           >在线体验数字人 <ArrowUpRight /></a>
-          <a href="#cases" className="text-link">查看项目案例 <ArrowUpRight /></a>
+          <AppLink href="/cases" className="text-link">查看项目案例 <ArrowUpRight /></AppLink>
         </div>
       </div>
     </section>
