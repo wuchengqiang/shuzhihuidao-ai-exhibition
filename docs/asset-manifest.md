@@ -16,7 +16,7 @@
 | `materials/references/05_xfyun_large_screen_scene.png` | 1440×900 | PNG | 数字人与大屏关系参考 | 禁止作为网站素材 |
 | `materials/references/06_xfyun_web_embed_scene.png` | 1440×900 | PNG | 多终端与入口参考 | 禁止作为网站素材 |
 
-`materials/generated/` 当前为空。
+`materials/generated/` 已保存三张第四阶段概念视觉原图；网站使用 `public/assets/generated/` 的 AVIF、WebP 与 JPEG 派生文件。
 
 ## 2. PDF 资料
 
@@ -69,9 +69,9 @@
 
 ## 6. 概念视觉计划
 
-后续生成并明确标记为“概念视觉”，只存放在 `public/assets/generated/`：
+已生成并明确标记为“概念视觉”，原图保存于 `materials/generated/`，网页派生文件保存于 `public/assets/generated/`：
 
-1. Hero 未来展厅主视觉：2560×1440，文字安全区，单一数字人终端。
+1. Hero 未来展厅主视觉：深色展厅、文字安全区、互动立屏与导览光线。
 2. AI 智能展陈系统视觉：大屏、触控、中控、内容与数据光流。
 3. AI 数字人展示视觉：单一角色融入立式终端/透明屏。
 
@@ -105,3 +105,9 @@
 - 4 张代表性资质证书缩略图。
 - 原始像素提取版本保存在 `materials/extracted/` 中，不进入网站构建；页面只使用 WebP 优化版本。
 - 提取过程由 `scripts/extract_pdf_assets.py` 固化，可在原 PDF 更新后重新生成。
+
+## 10. 第四阶段已落地概念视觉
+
+- 3 张原创概念视觉：Hero、AI 平台空间、AI 数字人终端。
+- 原始 PNG 保留在 `materials/generated/`；派生格式由 `scripts/optimize_generated_assets.py` 固化。
+- 页面使用 `picture` 提供 AVIF、WebP 和 JPEG 回退，且所有概念视觉都与真实 PDF 案例图区分使用。

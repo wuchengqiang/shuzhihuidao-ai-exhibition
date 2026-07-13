@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'motion/react';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
-import digitalHuman from '../../materials/digital-human/数字人形象.png';
+import { GENERATED_MEDIA } from '../config/media';
 
 const CAPABILITIES = ['连续对话', '展项知识问答', '企业知识库', '语音交互', '大屏内容联动', '中控设备联动', '本地化部署'];
 
@@ -20,10 +20,14 @@ export default function DigitalHuman() {
           transition={{ duration: 1 }}
         >
           <div className="digital-human-screen">
-            <img src={digitalHuman} alt="数字慧道展厅 AI 数字人形象" />
+            <picture>
+              <source type="image/avif" srcSet={GENERATED_MEDIA.digitalHuman.avifSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
+              <source type="image/webp" srcSet={GENERATED_MEDIA.digitalHuman.webpSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
+              <img src={GENERATED_MEDIA.digitalHuman.fallbackSrc} alt={GENERATED_MEDIA.digitalHuman.alt} loading="lazy" decoding="async" />
+            </picture>
             <div className="digital-human-screen__line" aria-hidden="true" />
           </div>
-          <span className="digital-human-visual__label">CONCEPT STAGE / SINGLE DIGITAL GUIDE</span>
+          <span className="digital-human-visual__label">CONCEPT VISUAL / SINGLE DIGITAL GUIDE</span>
         </motion.div>
 
         <div className="digital-human-copy">

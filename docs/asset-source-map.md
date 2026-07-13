@@ -1,4 +1,4 @@
-# PDF 资产来源映射
+# 资产来源映射
 
 本文件记录第三阶段已接入网站的 PDF 图片资产。页码均指 PDF 文件页码（从 1 开始），不是画册页面中印刷的跨页编号。
 
@@ -67,3 +67,15 @@
 | AI 设备集成能力 | 平台手册第 15-16 页 |
 
 平台手册第 7、17-19 页包含成本和成效百分比，因缺少商务与法务复核，本阶段未在官网使用。
+
+## 6. 第四阶段概念视觉
+
+下列素材由图像生成模型原创生成，只用于页面氛围与功能概念表达；不用于项目案例、资质或客户成果的事实证明。
+
+| 网站用途 | 原始文件 | 网站输出 | 视觉属性 | 页面位置 |
+|---|---|---|---|---|
+| 未来展厅 Hero | `materials/generated/hero-future-exhibition-original.png` | `public/assets/generated/hero-future-exhibition-{960,1600}.{avif,webp,jpg}` | 概念视觉 | 首页首屏背景 |
+| AI 平台空间 | `materials/generated/platform-system-original.png` | `public/assets/generated/platform-system-{960,1600}.{avif,webp,jpg}` | 概念视觉 | AI 平台章节背景 |
+| AI 数字人终端 | `materials/generated/digital-human-stage-original.png` | `public/assets/generated/digital-human-stage-{480,960}.{avif,webp,jpg}` | 概念视觉；基于已提供数字人形象作身份参考 | 数字人章节主视觉 |
+
+生成提示词、构图安全区和用途记录在 `docs/concept-visual-prompts.md`；派生格式由 `scripts/optimize_generated_assets.py` 生成。

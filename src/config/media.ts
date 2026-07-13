@@ -49,3 +49,24 @@ export const QUALIFICATION_MEDIA = [
   { src: '/assets/qualifications/qualification-03.webp', alt: '博物馆陈列展览施工单位资质证书', title: '陈列展览施工资质' },
   { src: '/assets/qualifications/qualification-04.webp', alt: '博物馆陈列展览设计单位资质证书', title: '陈列展览设计资质' },
 ] as const;
+
+export const GENERATED_MEDIA = {
+  hero: {
+    avifSrcSet: '/assets/generated/hero-future-exhibition-960.avif 960w, /assets/generated/hero-future-exhibition-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/hero-future-exhibition-960.webp 960w, /assets/generated/hero-future-exhibition-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/hero-future-exhibition-1600.jpg',
+    alt: '概念视觉：深色未来展厅中的发光导览路径与互动立屏',
+  },
+  platform: {
+    avifSrcSet: '/assets/generated/platform-system-960.avif 960w, /assets/generated/platform-system-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/platform-system-960.webp 960w, /assets/generated/platform-system-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/platform-system-1600.jpg',
+    alt: '概念视觉：展厅大屏、互动桌与中控节点的联动空间',
+  },
+  digitalHuman: {
+    avifSrcSet: '/assets/generated/digital-human-stage-480.avif 480w, /assets/generated/digital-human-stage-960.avif 960w',
+    webpSrcSet: '/assets/generated/digital-human-stage-480.webp 480w, /assets/generated/digital-human-stage-960.webp 960w',
+    fallbackSrc: '/assets/generated/digital-human-stage-960.jpg',
+    alt: '概念视觉：数字人位于透明立式终端中的展厅场景',
+  },
+} as const;

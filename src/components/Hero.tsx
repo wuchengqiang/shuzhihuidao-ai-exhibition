@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
+import { GENERATED_MEDIA } from '../config/media';
 
 export default function Hero() {
   const reduceMotion = useReducedMotion();
@@ -12,13 +13,11 @@ export default function Hero() {
       <div className="hero-coordinate hero-coordinate--side">DIGITAL EXHIBITION / 2026</div>
 
       <div className="hero-architecture" aria-hidden="true">
-        <div className="hero-wall hero-wall--left" />
-        <div className="hero-wall hero-wall--right" />
-        <div className="hero-ceiling" />
-        <div className="hero-floor" />
-        <div className="hero-screen">
-          <span>SPACE</span><span>CONTENT</span><span>INTELLIGENCE</span>
-        </div>
+        <picture className="hero-concept-media">
+          <source type="image/avif" srcSet={GENERATED_MEDIA.hero.avifSrcSet} sizes="100vw" />
+          <source type="image/webp" srcSet={GENERATED_MEDIA.hero.webpSrcSet} sizes="100vw" />
+          <img src={GENERATED_MEDIA.hero.fallbackSrc} alt="" fetchPriority="high" />
+        </picture>
         <motion.div
           className="hero-flow"
           initial={{ scaleX: 0, opacity: 0 }}

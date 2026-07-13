@@ -1,10 +1,17 @@
 import { motion } from 'motion/react';
+import { GENERATED_MEDIA } from '../config/media';
 import { PLATFORM_SYSTEMS } from '../data/platform';
 import { SectionHeading } from './ui/SectionHeading';
 
 export default function Platform() {
   return (
     <section id="platform" className="platform-journey dark-section">
+      <picture className="platform-journey__concept" aria-hidden="true">
+        <source type="image/avif" srcSet={GENERATED_MEDIA.platform.avifSrcSet} sizes="100vw" />
+        <source type="image/webp" srcSet={GENERATED_MEDIA.platform.webpSrcSet} sizes="100vw" />
+        <img src={GENERATED_MEDIA.platform.fallbackSrc} alt="" loading="lazy" decoding="async" />
+      </picture>
+      <span className="platform-journey__concept-label" aria-hidden="true">CONCEPT VISUAL / PLATFORM SPACE</span>
       <div className="section-wrap">
         <SectionHeading
           number="05"
