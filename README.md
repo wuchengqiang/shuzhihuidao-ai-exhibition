@@ -1,52 +1,48 @@
-# 文博空间与 AI 智能展陈综合服务网站 Demo
+# 数字慧道 · 文博空间与 AI 智能展陈
 
-本项目是一个展示企业“传统展馆与空间建设”和“AI 智能展陈”一体化服务能力的演示网站。
+数字慧道企业官网前端，围绕“未来数字艺术展馆”重新构建视觉系统，展示传统展陈、AI 展陈平台与数字人产品能力。
 
-## 开发技术栈
+## 技术栈
 
 - React 19
 - TypeScript
-- Vite
-- Tailwind CSS (v4)
-- Framer Motion
+- Vite 6
+- Tailwind CSS 4
+- Motion
 
-## 项目结构
+## 本地开发
 
-\`\`\`
-src/
-  components/     # 页面分块组件
-  config/         # 品牌、链接和媒体配置
-  data/           # 页面内容数据（案例、业务、资质等）
-  utils/          # 工具函数
-  App.tsx         # 根组件
-\`\`\`
+```bash
+pnpm install
+pnpm dev
+```
 
-## 替换本地素材和资料
+默认开发地址为 `http://localhost:3000`。
 
-本项目中的所有具体业务数据和图片都是占位符。在继续开发时，请在以下目录或文件中修改：
+## 常用命令
 
-1. **基本信息和配置**: 修改 \`src/config/brand.ts\` 和 \`src/config/links.ts\`
-2. **案例数据**: 修改 \`src/data/cases.ts\`
-3. **资质数据**: 修改 \`src/data/qualifications.ts\`
-4. **图片素材**: 本项目组件中目前使用了 CSS 渐变生成的占位图组件 (\`<PlaceholderImage />\`)，你可以建立 \`public/assets/\` 文件夹并使用真实的 \`<img>\` 标签替换占位图组件。
+```bash
+pnpm lint     # TypeScript 类型检查
+pnpm build    # 生产构建
+pnpm preview  # 预览生产构建
+```
 
-推荐的图片素材放置位置：
-- \`public/assets/hero/\`
-- \`public/assets/cases/\`
-- \`public/assets/platform/\`
-- \`public/assets/digital-human/\`
-- \`public/assets/qualifications/\`
-- \`public/assets/about/\`
+## 配置
 
-## 本地启动
+复制 `.env.example` 为 `.env.local`，按需设置：
 
-\`\`\`bash
-# 安装依赖
-npm install
+```bash
+VITE_DIGITAL_HUMAN_DEMO_URL="https://example.com"
+```
 
-# 启动开发服务器
-npm run dev
+未配置数字人体验地址时，页面会展示“体验通道配置中”，不会跳转到虚假链接。
 
-# 构建生产版本
-npm run build
-\`\`\`
+## 资料与设计文档
+
+- `docs/current-project-audit.md`：原项目审查
+- `docs/content-map.md`：内容映射
+- `docs/design-system-plan.md`：视觉重构方案
+- `docs/asset-manifest.md`：素材清单
+- `docs/implementation-plan.md`：实施计划
+
+PDF 原始资料保存在 `materials/pdf/`，因体积较大不纳入 Git。后续阶段将从 PDF 落地真实案例图文。

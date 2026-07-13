@@ -3,7 +3,6 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CorePositioning from './components/CorePositioning';
@@ -20,7 +19,7 @@ import Footer from './components/Footer';
 
 export default function App() {
   return (
-    <div className="min-h-screen">
+    <div className="site-shell">
       <Navbar />
       <main>
         <Hero />

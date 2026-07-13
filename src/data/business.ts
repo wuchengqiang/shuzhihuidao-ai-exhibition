@@ -2,21 +2,25 @@ export const TRADITIONAL_BUSINESS = [
   {
     id: "01",
     title: "展馆工程",
-    description: "服务于党建馆、廉洁馆、纪念馆、博物馆、企业馆和科技馆等展馆空间。",
+    eyebrow: "EXHIBITION ENGINEERING",
+    description: "从策划、空间设计到施工实施，建立可被长期使用和持续更新的展馆空间。",
   },
   {
     id: "02",
     title: "文化建设",
-    description: "围绕党建文化、廉洁文化、机关文化、企业文化和校园文化进行内容与空间建设。",
+    eyebrow: "CULTURAL NARRATIVE",
+    description: "把历史、组织与地域文化转化为清晰的展览叙事和空间体验。",
   },
   {
     id: "03",
     title: "空间创意",
-    description: "包含社区文旅、特色街区、景观环境和空间装饰设计。",
+    eyebrow: "SPATIAL CREATION",
+    description: "面向公共文化、社区文旅与特色场景，塑造具有辨识度的空间表达。",
   },
   {
     id: "04",
     title: "数字科技",
-    description: "将 AI 数字人、仿真交互、影视动画和创意视听融入展馆。",
+    eyebrow: "DIGITAL EXPERIENCE",
+    description: "将数字内容、触控交互、智能设备与展陈空间形成统一体验。",
   },
 ];
