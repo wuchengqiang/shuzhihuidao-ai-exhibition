@@ -1,0 +1,6 @@
+{
+  "name": "文博空间与 AI 智能展陈",
+  "description": "文博空间与 AI 智能展陈综合服务企业宣传网站 Demo",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
