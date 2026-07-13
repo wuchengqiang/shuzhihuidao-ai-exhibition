@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'motion/react';
 import { CASES } from '../data/cases';
 import { SectionHeading } from './ui/SectionHeading';
@@ -10,34 +9,56 @@ export default function Cases() {
         <SectionHeading
           number="04"
           eyebrow="SELECTED WORKS"
-          title="被真实建造的空间"
-          description="以项目为章节，而不是把案例压缩成一排缩略卡片。第三阶段将从画册中提取完整主图与细节图。"
+          title="真实项目，成为空间叙事的证据"
+          description="以下项目名称、说明与设计效果图均来自数字慧道公司画册，并保留 PDF 文件页码以供追溯。"
           theme="light"
         />
 
         <div className="case-list">
-          {CASES.map((item, index) => (
-            <motion.article
-              key={item.id}
-              className={`case-story ${index % 2 ? 'case-story--reverse' : ''}`}
-              initial={{ opacity: 0, y: 44 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: .2 }}
-              transition={{ duration: .85 }}
-            >
-              <div className={`case-story__media case-story__media--${item.tone}`}>
-                <span className="case-story__frame" aria-hidden="true" />
-                <span className="case-story__source">SOURCE / COMPANY PROFILE · P.{item.page}</span>
-              </div>
-              <div className="case-story__copy">
-                <span className="case-story__number">{String(index + 1).padStart(2, '0')}</span>
-                <span className="micro-label">{item.category}</span>
-                <h3>{item.title}</h3>
-                <p>真实项目资料已完成页码核验；项目图和说明将在下一阶段从 PDF 独立提取并建立来源记录。</p>
-                <span className="case-story__link">案例资料整理中 <ArrowUpRight /></span>
-              </div>
-            </motion.article>
-          ))}
+          {CASES.map((item, index) => {
+            const [main, ...details] = item.media;
+
+            return (
+              <motion.article
+                key={item.id}
+                className={`case-story ${index % 2 ? 'case-story--reverse' : ''}`}
+                initial={{ opacity: 0, y: 44 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: .15 }}
+                transition={{ duration: .85 }}
+              >
+                <div className="case-story__media">
+                  <figure className="case-story__main">
+                    <img
+                      src={main.src}
+                      srcSet={main.srcSet}
+                      sizes="(max-width: 860px) 100vw, 64vw"
+                      alt={main.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption>设计效果图 · COMPANY PROFILE P.{item.source.filePage}</figcaption>
+                  </figure>
+                  <div className="case-story__details">
+                    {details.map((media) => (
+                      <figure key={media.src}>
+                        <img src={media.src} alt={media.alt} loading="lazy" decoding="async" />
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+                <div className="case-story__copy">
+                  <span className="case-story__number">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="micro-label">{item.category}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                  <span className="case-story__source-note">
+                    来源：{item.source.document} · 文件第 {item.source.filePage} 页
+                  </span>
+                </div>
+              </motion.article>
+            );
+          })}
         </div>
       </div>
     </section>

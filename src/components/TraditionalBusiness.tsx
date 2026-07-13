@@ -23,10 +23,17 @@ export default function TraditionalBusiness() {
               viewport={{ once: true, amount: .25 }}
               transition={{ duration: .9, delay: index * .08 }}
             >
-              <div className="business-piece__visual" aria-hidden="true">
-                <span className="business-piece__horizon" />
-                <span className="business-piece__light" />
-              </div>
+              <figure className="business-piece__visual">
+                <img
+                  src={item.media.src}
+                  srcSet={item.media.srcSet}
+                  sizes="(max-width: 860px) 100vw, 58vw"
+                  alt={item.media.alt}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>设计效果图 · 公司画册 P.{item.media.sourcePage}</figcaption>
+              </figure>
               <div className="business-piece__caption">
                 <span>{item.id}</span>
                 <div>
@@ -39,7 +46,7 @@ export default function TraditionalBusiness() {
           ))}
         </div>
 
-        <p className="asset-note">本章节影像将在第三阶段由公司画册真实项目图替换</p>
+        <p className="asset-note">本章节影像均提取自公司画册，按原资料属性标注为设计效果图</p>
       </div>
     </section>
   );

@@ -14,6 +14,7 @@ export default function About() {
         <div className="about-copy">
           <h2>{ABOUT.lead}</h2>
           {ABOUT.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          <small className="about-source">资料来源：{ABOUT.source.document} · 文件第 {ABOUT.source.filePage} 页</small>
           <div className="about-axiom">
             <span>SPACE</span><i />
             <span>CONTENT</span><i />
