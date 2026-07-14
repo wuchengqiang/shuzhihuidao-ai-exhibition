@@ -57,6 +57,12 @@ export const GENERATED_MEDIA = {
     fallbackSrc: '/assets/generated/hero-digital-guide-1600.jpg',
     alt: '概念视觉：数字人位于未来展厅右侧透明终端中',
   },
+  spaces: {
+    avifSrcSet: '/assets/generated/exhibition-corridor-960.avif 960w, /assets/generated/exhibition-corridor-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/exhibition-corridor-960.webp 960w, /assets/generated/exhibition-corridor-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/exhibition-corridor-1600.jpg',
+    alt: '概念视觉：黑色石材展厅、弧形顶面与蓝色导览光线',
+  },
   platform: {
     avifSrcSet: '/assets/generated/platform-system-960.avif 960w, /assets/generated/platform-system-1600.avif 1600w',
     webpSrcSet: '/assets/generated/platform-system-960.webp 960w, /assets/generated/platform-system-1600.webp 1600w',
@@ -64,9 +70,33 @@ export const GENERATED_MEDIA = {
     alt: '概念视觉：展厅大屏、互动桌与中控节点的联动空间',
   },
   digitalHuman: {
+    avifSrcSet: '/assets/generated/digital-human-technology-960.avif 960w, /assets/generated/digital-human-technology-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/digital-human-technology-960.webp 960w, /assets/generated/digital-human-technology-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/digital-human-technology-1600.jpg',
+    alt: '概念视觉：全息科技数字人位于未来博物馆展厅中',
+  },
+  digitalHumanStage: {
     avifSrcSet: '/assets/generated/digital-human-stage-480.avif 480w, /assets/generated/digital-human-stage-960.avif 960w',
     webpSrcSet: '/assets/generated/digital-human-stage-480.webp 480w, /assets/generated/digital-human-stage-960.webp 960w',
     fallbackSrc: '/assets/generated/digital-human-stage-960.jpg',
     alt: '概念视觉：数字人位于透明立式终端中的展厅场景',
   },
+  cases: {
+    avifSrcSet: '/assets/generated/cases-archive-960.avif 960w, /assets/generated/cases-archive-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/cases-archive-960.webp 960w, /assets/generated/cases-archive-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/cases-archive-1600.jpg',
+    alt: '概念视觉：项目档案展厅中的展陈模型与光影墙',
+  },
+  about: {
+    avifSrcSet: '/assets/generated/about-studio-960.avif 960w, /assets/generated/about-studio-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/about-studio-960.webp 960w, /assets/generated/about-studio-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/about-studio-1600.jpg',
+    alt: '概念视觉：展陈设计工作室中的材料样本与空间装置',
+  },
 } as const;
+
+export const DIGITAL_HUMAN_PROFILE_MEDIA = [
+  { id: '01', avifSrcSet: '/assets/digital-human/avatar-01-480.avif 480w, /assets/digital-human/avatar-01-960.avif 960w', webpSrcSet: '/assets/digital-human/avatar-01-480.webp 480w, /assets/digital-human/avatar-01-960.webp 960w', fallbackSrc: '/assets/digital-human/avatar-01-960.jpg', alt: '数字人形象资料 01' },
+  { id: '02', avifSrcSet: '/assets/digital-human/avatar-02-480.avif 480w, /assets/digital-human/avatar-02-960.avif 960w', webpSrcSet: '/assets/digital-human/avatar-02-480.webp 480w, /assets/digital-human/avatar-02-960.webp 960w', fallbackSrc: '/assets/digital-human/avatar-02-960.jpg', alt: '数字人形象资料 02' },
+  { id: '03', avifSrcSet: '/assets/digital-human/avatar-03-480.avif 480w, /assets/digital-human/avatar-03-960.avif 960w', webpSrcSet: '/assets/digital-human/avatar-03-480.webp 480w, /assets/digital-human/avatar-03-960.webp 960w', fallbackSrc: '/assets/digital-human/avatar-03-960.jpg', alt: '数字人形象资料 03' },
+] as const;

@@ -78,5 +78,10 @@
 | 未来展厅 Hero（初版保留） | `materials/generated/hero-future-exhibition-original.png` | `public/assets/generated/hero-future-exhibition-{960,1600}.{avif,webp,jpg}` | 概念视觉 | 原始备选 |
 | AI 平台空间 | `materials/generated/platform-system-original.png` | `public/assets/generated/platform-system-{960,1600}.{avif,webp,jpg}` | 概念视觉 | AI 平台章节背景 |
 | AI 数字人终端 | `materials/generated/digital-human-stage-original.png` | `public/assets/generated/digital-human-stage-{480,960}.{avif,webp,jpg}` | 概念视觉；基于已提供数字人形象作身份参考 | 数字人章节主视觉 |
+| 空间实践页展厅背景 | `materials/generated/exhibition-corridor-original.png` | `public/assets/generated/exhibition-corridor-{960,1600}.{avif,webp,jpg}` | 用户提供的展厅氛围图 | `/spaces` 页首背景 |
+| AI 数字人页首背景 | `materials/generated/digital-human-technology-original.png` | `public/assets/generated/digital-human-technology-{960,1600}.{avif,webp,jpg}` | 图像生成模型原创概念视觉 | `/digital-human` 页首背景 |
+| 项目案例页首背景 | `materials/generated/cases-archive-original.png` | `public/assets/generated/cases-archive-{960,1600}.{avif,webp,jpg}` | 图像生成模型原创概念视觉 | `/cases` 页首背景 |
+| 关于我们页首背景 | `materials/generated/about-studio-original.png` | `public/assets/generated/about-studio-{960,1600}.{avif,webp,jpg}` | 图像生成模型原创概念视觉 | `/about` 页首背景 |
+| 数字人形象资料 | `materials/digital-human/数字人形象{1,2,3}.png` | `public/assets/digital-human/avatar-{01,02,03}-{480,960}.{avif,webp,jpg}` | 用户提供的形象资料 | `/digital-human` 形象库 |
 
 生成提示词、构图安全区和用途记录在 `docs/concept-visual-prompts.md`；派生格式由 `scripts/optimize_generated_assets.py` 生成。

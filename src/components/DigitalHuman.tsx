@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { motion } from 'motion/react';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
-import { GENERATED_MEDIA } from '../config/media';
+import { DIGITAL_HUMAN_PROFILE_MEDIA, GENERATED_MEDIA } from '../config/media';
 
 const CAPABILITIES = ['连续对话', '展项知识问答', '企业知识库', '语音交互', '大屏内容联动', '中控设备联动', '本地化部署'];
 
@@ -21,9 +21,9 @@ export default function DigitalHuman() {
         >
           <div className="digital-human-screen">
             <picture>
-              <source type="image/avif" srcSet={GENERATED_MEDIA.digitalHuman.avifSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
-              <source type="image/webp" srcSet={GENERATED_MEDIA.digitalHuman.webpSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
-              <img src={GENERATED_MEDIA.digitalHuman.fallbackSrc} alt={GENERATED_MEDIA.digitalHuman.alt} loading="lazy" decoding="async" />
+              <source type="image/avif" srcSet={GENERATED_MEDIA.digitalHumanStage.avifSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
+              <source type="image/webp" srcSet={GENERATED_MEDIA.digitalHumanStage.webpSrcSet} sizes="(max-width: 860px) 100vw, 46vw" />
+              <img src={GENERATED_MEDIA.digitalHumanStage.fallbackSrc} alt={GENERATED_MEDIA.digitalHumanStage.alt} loading="lazy" decoding="async" />
             </picture>
             <div className="digital-human-screen__line" aria-hidden="true" />
           </div>
@@ -52,6 +52,22 @@ export default function DigitalHuman() {
               <i />{HAS_DIGITAL_HUMAN_DEMO ? '在线体验已部署' : '等待配置体验地址'}
             </span>
           </div>
+        </div>
+      </div>
+      <div className="section-wrap digital-human-profiles">
+        <div className="digital-human-profiles__heading">
+          <span className="micro-label">PERSONA REFERENCE</span>
+          <p>数字人形象库</p>
+        </div>
+        <div className="digital-human-profiles__grid">
+          {DIGITAL_HUMAN_PROFILE_MEDIA.map((profile) => <figure key={profile.id}>
+            <picture>
+              <source type="image/avif" srcSet={profile.avifSrcSet} sizes="(max-width: 640px) 100vw, 33vw" />
+              <source type="image/webp" srcSet={profile.webpSrcSet} sizes="(max-width: 640px) 100vw, 33vw" />
+              <img src={profile.fallbackSrc} alt={profile.alt} loading="lazy" decoding="async" />
+            </picture>
+            <figcaption><span>PERSONA {profile.id}</span><strong>数字人形象 {profile.id}</strong></figcaption>
+          </figure>)}
         </div>
       </div>
     </section>
