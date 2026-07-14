@@ -1,8 +1,14 @@
 import type { ReactNode } from 'react';
+import { GENERATED_MEDIA } from '../config/media';
 import { AppLink } from '../components/ui/AppLink';
 
-export function PageHero({ eyebrow, title, description, children }: { eyebrow: string; title: string; description: string; children?: ReactNode }) {
-  return <section className="page-hero dark-section"><div className="section-wrap">
+type Visual = keyof typeof GENERATED_MEDIA;
+
+export function PageHero({ eyebrow, title, description, children, visual = 'hero' }: { eyebrow: string; title: string; description: string; children?: ReactNode; visual?: Visual }) {
+  const media = GENERATED_MEDIA[visual];
+  return <section className={`page-hero page-hero--${visual} dark-section`}><picture className="page-hero__visual" aria-hidden="true">
+    <source type="image/avif" srcSet={media.avifSrcSet} sizes="100vw" /><source type="image/webp" srcSet={media.webpSrcSet} sizes="100vw" /><img src={media.fallbackSrc} alt="" />
+  </picture><div className="section-wrap">
     <span className="micro-label">{eyebrow}</span><h1>{title}</h1><p>{description}</p>
     {children && <div className="page-hero__actions">{children}</div>}
   </div></section>;

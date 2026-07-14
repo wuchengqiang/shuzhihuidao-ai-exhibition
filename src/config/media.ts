@@ -52,10 +52,10 @@ export const QUALIFICATION_MEDIA = [
 
 export const GENERATED_MEDIA = {
   hero: {
-    avifSrcSet: '/assets/generated/hero-future-exhibition-960.avif 960w, /assets/generated/hero-future-exhibition-1600.avif 1600w',
-    webpSrcSet: '/assets/generated/hero-future-exhibition-960.webp 960w, /assets/generated/hero-future-exhibition-1600.webp 1600w',
-    fallbackSrc: '/assets/generated/hero-future-exhibition-1600.jpg',
-    alt: '概念视觉：深色未来展厅中的发光导览路径与互动立屏',
+    avifSrcSet: '/assets/generated/hero-digital-guide-960.avif 960w, /assets/generated/hero-digital-guide-1600.avif 1600w',
+    webpSrcSet: '/assets/generated/hero-digital-guide-960.webp 960w, /assets/generated/hero-digital-guide-1600.webp 1600w',
+    fallbackSrc: '/assets/generated/hero-digital-guide-1600.jpg',
+    alt: '概念视觉：数字人位于未来展厅右侧透明终端中',
   },
   platform: {
     avifSrcSet: '/assets/generated/platform-system-960.avif 960w, /assets/generated/platform-system-1600.avif 1600w',

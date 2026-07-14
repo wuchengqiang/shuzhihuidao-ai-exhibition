@@ -3,11 +3,25 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { NAVIGATION } from '../data/navigation';
 import { DIGITAL_HUMAN_DEMO_URL, HAS_DIGITAL_HUMAN_DEMO } from '../config/links';
 import { AppLink } from './ui/AppLink';
+import { useRoute } from '../router';
 import logo from '../../materials/brand/数字慧道公司logo.png';
+
+const ACTIVE_NAV_BY_ROUTE = {
+  home: '/',
+  spaces: '/spaces',
+  smart: '/smart-exhibition',
+  digitalHuman: '/digital-human',
+  cases: '/cases',
+  caseDetail: '/cases',
+  about: '/about',
+  notFound: '',
+} as const;
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const route = useRoute();
+  const activeHref = ACTIVE_NAV_BY_ROUTE[route.name];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
@@ -31,7 +45,7 @@ export default function Navbar() {
 
       <nav className="desktop-nav" aria-label="主导航">
         {NAVIGATION.map((item) => (
-          <AppLink key={item.href} href={item.href}>{item.label}</AppLink>
+          <AppLink key={item.href} href={item.href} className={item.href === activeHref ? 'is-active' : undefined} aria-current={item.href === activeHref ? 'page' : undefined}>{item.label}</AppLink>
         ))}
       </nav>
 

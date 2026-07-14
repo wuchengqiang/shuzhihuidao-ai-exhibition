@@ -15,6 +15,10 @@ SOURCE = ROOT / "materials" / "generated"
 OUTPUT = ROOT / "public" / "assets" / "generated"
 
 ASSETS = {
+    "hero-digital-guide": {
+        "source": "hero-digital-guide-original.png",
+        "widths": (960, 1600),
+    },
     "hero-future-exhibition": {
         "source": "hero-future-exhibition-original.png",
         "widths": (960, 1600),

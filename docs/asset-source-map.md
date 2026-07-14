@@ -74,7 +74,8 @@
 
 | 网站用途 | 原始文件 | 网站输出 | 视觉属性 | 页面位置 |
 |---|---|---|---|---|
-| 未来展厅 Hero | `materials/generated/hero-future-exhibition-original.png` | `public/assets/generated/hero-future-exhibition-{960,1600}.{avif,webp,jpg}` | 概念视觉 | 首页首屏背景 |
+| 未来展厅 Hero（当前） | `materials/generated/hero-digital-guide-original.png` | `public/assets/generated/hero-digital-guide-{960,1600}.{avif,webp,jpg}` | 概念视觉；基于已提供数字人形象作身份参考 | 首页首屏背景 |
+| 未来展厅 Hero（初版保留） | `materials/generated/hero-future-exhibition-original.png` | `public/assets/generated/hero-future-exhibition-{960,1600}.{avif,webp,jpg}` | 概念视觉 | 原始备选 |
 | AI 平台空间 | `materials/generated/platform-system-original.png` | `public/assets/generated/platform-system-{960,1600}.{avif,webp,jpg}` | 概念视觉 | AI 平台章节背景 |
 | AI 数字人终端 | `materials/generated/digital-human-stage-original.png` | `public/assets/generated/digital-human-stage-{480,960}.{avif,webp,jpg}` | 概念视觉；基于已提供数字人形象作身份参考 | 数字人章节主视觉 |
 

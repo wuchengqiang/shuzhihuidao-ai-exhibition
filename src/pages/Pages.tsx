@@ -13,11 +13,11 @@ import { CASES } from '../data/cases';
 import { PageHero } from './PageHero';
 import type { Route } from '../router';
 
-export function SpacesPage() { return <><PageHero eyebrow="SPATIAL PRACTICE" title="让真实空间先成立" description="从策划定位、文化叙事到施工实施，数字慧道以空间为展览体验的第一层基础。"><AppLink className="button button--light" href="/cases">查看空间案例 <ArrowUpRight /></AppLink></PageHero><CorePositioning /><TraditionalBusiness /><ServiceProcess /></>; }
-export function SmartPage() { return <><PageHero eyebrow="INTELLIGENT EXHIBITION" title="让内容、终端与设备协同" description="以内容管理、智能处理和终端集成为核心，建立可持续更新的展厅运行系统。"><AppLink className="button button--light" href="/digital-human">探索 AI 数字人 <ArrowUpRight /></AppLink></PageHero><Platform /><SmartLinkage /><ServiceProcess /></>; }
-export function DigitalHumanPage() { return <><PageHero eyebrow="AI DIGITAL HUMAN" title="把讲解变成可对话的体验" description="将数字人形象、展项知识、语音交互与现场设备联动，形成展厅中的智能入口。"><AppLink className="button button--light" href="/smart-exhibition">了解系统能力 <ArrowUpRight /></AppLink></PageHero><DigitalHuman /><SmartLinkage /></>; }
-export function CasesPage() { return <><PageHero eyebrow="SELECTED WORKS" title="项目案例与来源可追溯" description="项目名称、说明和图片均来自公司画册；页面保留文件页码，并将画册效果图明确标注。" /><Cases /></>; }
-export function AboutPage() { return <><PageHero eyebrow="ABOUT DIGITAL HUIDAO" title="空间、内容与智能的整合实践" description="公司介绍、资质名称与代表性证书影像均基于已核验的公司画册资料。" /><About /><Qualifications /></>; }
+export function SpacesPage() { return <><PageHero visual="hero" eyebrow="SPATIAL PRACTICE" title="让真实空间先成立" description="从策划定位、文化叙事到施工实施，数字慧道以空间为展览体验的第一层基础。"><AppLink className="button button--light" href="/cases">查看空间案例 <ArrowUpRight /></AppLink></PageHero><CorePositioning /><TraditionalBusiness /><ServiceProcess /></>; }
+export function SmartPage() { return <><PageHero visual="platform" eyebrow="INTELLIGENT EXHIBITION" title="让内容、终端与设备协同" description="以内容管理、智能处理和终端集成为核心，建立可持续更新的展厅运行系统。"><AppLink className="button button--light" href="/digital-human">探索 AI 数字人 <ArrowUpRight /></AppLink></PageHero><Platform /><SmartLinkage /><ServiceProcess /></>; }
+export function DigitalHumanPage() { return <><PageHero visual="digitalHuman" eyebrow="AI DIGITAL HUMAN" title="把讲解变成可对话的体验" description="将数字人形象、展项知识、语音交互与现场设备联动，形成展厅中的智能入口。"><AppLink className="button button--light" href="/smart-exhibition">了解系统能力 <ArrowUpRight /></AppLink></PageHero><DigitalHuman /><SmartLinkage /></>; }
+export function CasesPage() { return <><PageHero visual="hero" eyebrow="SELECTED WORKS" title="项目案例与来源可追溯" description="项目名称、说明和图片均来自公司画册；页面保留文件页码，并将画册效果图明确标注。" /><Cases /></>; }
+export function AboutPage() { return <><PageHero visual="platform" eyebrow="ABOUT DIGITAL HUIDAO" title="空间、内容与智能的整合实践" description="公司介绍、资质名称与代表性证书影像均基于已核验的公司画册资料。" /><About /><Qualifications /></>; }
 
 export function CaseDetailPage({ slug }: { slug: string }) {
   const item = CASES.find((caseItem) => caseItem.slug === slug);

@@ -76,9 +76,13 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .brand-lockup img { display: block; width: 100%; filter: brightness(0) invert(1); }
 .desktop-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.2vw, 42px); }
 .desktop-nav a { position: relative; padding: 10px 0; color: rgba(245, 246, 244, .7); font-size: 12px; letter-spacing: .08em; }
-.desktop-nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 2px; height: 1px; background: var(--cyan); transition: right .28s ease; }
+.desktop-nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 2px; height: 1px; background: var(--cyan); box-shadow: 0 0 10px rgba(94,231,231,.72); transition: right .28s ease; }
+.desktop-nav a::before { content: ""; position: absolute; left: 50%; bottom: -1px; width: 5px; height: 5px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 14px 4px rgba(94,231,231,.34); opacity: 0; transform: translateX(-50%) scale(.4); transition: opacity .28s ease, transform .28s ease; }
 .desktop-nav a:hover { color: var(--text); }
 .desktop-nav a:hover::after { right: 0; }
+.desktop-nav a.is-active { color: var(--text); }
+.desktop-nav a.is-active::after { right: 0; }
+.desktop-nav a.is-active::before { opacity: 1; transform: translateX(-50%) scale(1); }
 .nav-experience { display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid rgba(94, 231, 231, .6); color: var(--cyan); font-size: 12px; letter-spacing: .08em; }
 .nav-experience svg { width: 15px; }
 .mobile-menu-button { display: none; padding: 8px; border: 0; background: none; color: var(--text); }
@@ -105,7 +109,12 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* Detail pages */
-.page-hero { min-height: min(72svh, 760px); display: flex; align-items: end; padding: 180px 0 100px; background: radial-gradient(circle at 78% 30%, rgba(72,191,216,.18), transparent 28%), linear-gradient(135deg, #05080d 30%, #0b1f2a); }
+.page-hero { position: relative; isolation: isolate; min-height: min(72svh, 760px); display: flex; align-items: end; padding: 180px 0 100px; overflow: hidden; background: #07121c; }
+.page-hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(5,8,13,.88) 0%, rgba(5,8,13,.56) 46%, rgba(5,8,13,.28) 100%), linear-gradient(0deg, rgba(5,8,13,.5), transparent 55%); }
+.page-hero__visual { position: absolute; z-index: -2; inset: 0; display: block; background: #103143; }
+.page-hero__visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: brightness(1.08) saturate(.9) contrast(1.02); }
+.page-hero--platform .page-hero__visual img { object-fit: contain; filter: brightness(1.3) saturate(1.06) contrast(.96); }
+.page-hero--digitalHuman .page-hero__visual img { object-position: 20% center; filter: brightness(1.14) saturate(.92); }
 .page-hero .micro-label { color: var(--cyan); }
 .page-hero h1 { max-width: 1050px; margin: 28px 0; font-size: clamp(52px, 8vw, 124px); font-weight: 300; letter-spacing: -.07em; line-height: .98; }
 .page-hero p { max-width: 660px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.9; }
@@ -375,13 +384,16 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 @media (max-width: 560px) {
   .section-wrap, .hero-content { width: min(100% - 32px, 1500px); }
   .hero-coordinate--top { right: 16px; top: 92px; }
-  .hero-concept-media img { object-position: 72% center; }
+  .hero-concept-media img { object-position: 88% center; }
   .hero-content { justify-content: flex-end; padding: 130px 0 66px; }
   .hero-kicker { margin-bottom: 24px; }
   .hero-content h1 { font-size: clamp(46px, 15vw, 72px); }
   .hero-bottom { margin-top: 34px; gap: 26px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .page-hero { min-height: 620px; padding: 140px 0 72px; }
+  .page-hero__visual img { object-position: 72% center; }
+  .page-hero--platform .page-hero__visual img { object-fit: cover; object-position: center; }
+  .page-hero--digitalHuman .page-hero__visual img { object-position: 38% center; }
   .page-hero h1 { font-size: 54px; }
   .case-detail { padding: 110px 0; }
   .case-detail__back { margin-bottom: 56px; }
