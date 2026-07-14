@@ -119,9 +119,9 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .page-hero__visual { position: absolute; z-index: -2; inset: 0; display: block; background: #103143; }
 .page-hero__visual img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: brightness(1.19) saturate(1.02) contrast(.99); }
 .page-hero--platform .page-hero__visual img { object-fit: cover; object-position: center; filter: brightness(1.32) saturate(1.1) contrast(.96); }
-.page-hero--platform .section-wrap { display: block; padding-left: 54%; }
+.page-hero--platform .section-wrap { display: block; padding-left: 50%; }
 .page-hero--platform .micro-label, .page-hero--platform h1, .page-hero--platform p, .page-hero--platform .page-hero__actions { width: 100%; max-width: none; }
-.page-hero--platform h1 { font-size: clamp(42px, 4.5vw, 76px); white-space: normal; }
+.page-hero--platform h1 { font-size: clamp(36px, 3.8vw, 64px); white-space: normal; }
 .page-hero--platform h1 span { display: block; white-space: nowrap; }
 .page-hero--platform .page-hero__actions { margin-top: 42px; }
 .page-hero--digitalHuman .page-hero__visual img { object-position: center; filter: brightness(1.25) saturate(1.06); }
@@ -144,7 +144,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .case-detail__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
 .case-detail__grid figure { aspect-ratio: 16 / 9; }
 .case-detail__grid img { width: 100%; height: 100%; object-fit: cover; }
-.case-detail figcaption { position: absolute; left: 16px; bottom: 14px; padding: 7px 10px; background: rgba(3,7,11,.78); color: rgba(245,246,244,.74); font-size: 8px; letter-spacing: .12em; }
 .hero-scroll { position: absolute; right: 42px; bottom: 34px; z-index: 3; display: flex; align-items: center; gap: 12px; color: rgba(245,246,244,.4); font-size: 9px; letter-spacing: .18em; }
 .hero-scroll svg { width: 15px; }
 
@@ -212,7 +211,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .case-story__main { aspect-ratio: 16 / 10; }
 .case-story__main img, .case-story__details img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s ease; }
 .case-story__main:hover img, .case-story__details figure:hover img { transform: scale(1.025); }
-.case-story__main figcaption { position: absolute; left: 16px; bottom: 14px; padding: 7px 10px; background: rgba(3,7,11,.78); color: rgba(245,246,244,.72); font-size: 8px; letter-spacing: .12em; }
 .case-story__details { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .case-story__details figure { aspect-ratio: 16 / 8.7; }
 .case-story__copy { position: relative; padding-top: 80px; }
@@ -240,7 +238,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .platform-chapter__visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(5,8,13,.08), rgba(5,8,13,.58)); }
 .platform-chapter__visual img { width: 100%; height: 520px; object-fit: cover; filter: saturate(.8) contrast(1.04); transition: transform 1s ease; }
 .platform-chapter__visual:hover img { transform: scale(1.025); }
-.platform-chapter__visual figcaption { position: absolute; z-index: 2; left: 18px; bottom: 16px; color: rgba(245,246,244,.64); font-size: 8px; letter-spacing: .14em; }
 .platform-chapter__copy .micro-label { color: var(--cyan); }
 .platform-chapter__copy h3 { margin: 28px 0 12px; font-size: clamp(36px, 4.2vw, 66px); font-weight: 300; letter-spacing: -.05em; line-height: 1.1; }
 .platform-chapter__copy strong { color: var(--warm); font-size: 18px; font-weight: 400; }
@@ -259,7 +256,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .digital-human-screen picture { display: block; width: 100%; height: 100%; }
 .digital-human-screen img { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: saturate(.78) contrast(1.04) brightness(1.12); transform: scale(1.01); }
 .digital-human-screen__line { position: absolute; z-index: 2; left: 0; right: 0; top: 66%; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); box-shadow: 0 0 16px var(--cyan); }
-.digital-human-visual__label { position: absolute; left: 18px; bottom: 20px; z-index: 3; font-size: 9px; letter-spacing: .15em; color: rgba(245,246,244,.45); }
 .digital-human-copy .exhibit-heading__meta { margin-bottom: 50px; }
 .digital-human-copy h2 { margin: 0; font-size: clamp(50px, 6vw, 92px); font-weight: 300; letter-spacing: -.06em; line-height: 1.02; }
 .digital-human-copy > p { max-width: 640px; margin: 40px 0; color: var(--muted); font-size: 16px; line-height: 1.9; }

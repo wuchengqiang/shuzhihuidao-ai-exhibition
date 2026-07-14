@@ -34,7 +34,6 @@ export default function Platform() {
               <div className="platform-chapter__number">{system.id}</div>
               <figure className="platform-chapter__visual">
                 <img src={system.media.src} alt={system.media.alt} loading="lazy" decoding="async" />
-                <figcaption>平台手册场景图 · P.{system.media.sourcePage}</figcaption>
               </figure>
               <div className="platform-chapter__copy">
                 <span className="micro-label">SYSTEM / {system.id}</span>

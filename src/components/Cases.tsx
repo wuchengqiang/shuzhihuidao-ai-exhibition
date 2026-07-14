@@ -38,7 +38,6 @@ export default function Cases() {
                       loading="lazy"
                       decoding="async"
                     />
-                    <figcaption>设计效果图 · COMPANY PROFILE P.{item.source.filePage}</figcaption>
                   </figure>
                   <div className="case-story__details">
                     {details.map((media) => (

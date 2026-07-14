@@ -26,8 +26,8 @@ export function CaseDetailPage({ slug }: { slug: string }) {
   return <article className="case-detail light-section"><div className="section-wrap">
     <AppLink className="case-detail__back" href="/cases">← 返回项目案例</AppLink>
     <header className="case-detail__header"><span className="micro-label">{item.category}</span><h1>{item.title}</h1><p>{item.summary}</p><small>资料来源：{item.source.document} · 文件第 {item.source.filePage} 页 · 图像属性：设计效果图</small></header>
-    <figure className="case-detail__main"><img src={main.src} srcSet={main.srcSet} sizes="(max-width: 860px) 100vw, 1200px" alt={main.alt} fetchPriority="high" /><figcaption>设计效果图 · COMPANY PROFILE P.{item.source.filePage}</figcaption></figure>
-    <div className="case-detail__grid">{details.map((media) => <figure key={media.src}><img src={media.src} alt={media.alt} loading="lazy" decoding="async" /><figcaption>设计效果图</figcaption></figure>)}</div>
+    <figure className="case-detail__main"><img src={main.src} srcSet={main.srcSet} sizes="(max-width: 860px) 100vw, 1200px" alt={main.alt} fetchPriority="high" /></figure>
+    <div className="case-detail__grid">{details.map((media) => <figure key={media.src}><img src={media.src} alt={media.alt} loading="lazy" decoding="async" /></figure>)}</div>
   </div></article>;
 }
 

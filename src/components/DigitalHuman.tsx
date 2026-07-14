@@ -27,7 +27,6 @@ export default function DigitalHuman() {
             </picture>
             <div className="digital-human-screen__line" aria-hidden="true" />
           </div>
-          <span className="digital-human-visual__label">CONCEPT VISUAL / SINGLE DIGITAL GUIDE</span>
         </motion.div>
 
         <div className="digital-human-copy">
