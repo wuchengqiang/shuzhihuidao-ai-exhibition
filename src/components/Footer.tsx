@@ -14,8 +14,10 @@ export default function Footer() {
           {NAVIGATION.slice(1).map((item) => <AppLink key={item.href} href={item.href}>{item.label}</AppLink>)}
         </nav>
         <div className="site-footer__legal">
+          <a href={`tel:${BRAND.phone}`}>{BRAND.phone}</a>
+          <a href={`mailto:${BRAND.email}`}>{BRAND.email}</a>
+          <span>{BRAND.address}</span>
           <span>{BRAND.copyright}</span>
-          <span>{BRAND.icp}</span>
         </div>
       </div>
     </footer>
