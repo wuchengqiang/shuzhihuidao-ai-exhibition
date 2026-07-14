@@ -4,7 +4,7 @@ import { AppLink } from '../components/ui/AppLink';
 
 type Visual = keyof typeof GENERATED_MEDIA;
 
-export function PageHero({ eyebrow, title, description, children, visual = 'hero' }: { eyebrow: string; title: string; description: string; children?: ReactNode; visual?: Visual }) {
+export function PageHero({ eyebrow, title, description, children, visual = 'hero' }: { eyebrow: string; title: ReactNode; description: string; children?: ReactNode; visual?: Visual }) {
   const media = GENERATED_MEDIA[visual];
   return <section className={`page-hero page-hero--${visual} dark-section`}><picture className="page-hero__visual" aria-hidden="true">
     <source type="image/avif" srcSet={media.avifSrcSet} sizes="100vw" /><source type="image/webp" srcSet={media.webpSrcSet} sizes="100vw" /><img src={media.fallbackSrc} alt="" />
