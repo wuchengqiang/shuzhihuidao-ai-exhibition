@@ -39,8 +39,8 @@ export default function Navbar() {
 
   return (
     <header className={`museum-nav ${scrolled ? 'museum-nav--solid' : ''}`}>
-      <AppLink href="/" className="brand-lockup" aria-label="数字慧道首页">
-        <img src={logo} alt="数字慧道" />
+      <AppLink href="/" className="brand-lockup" aria-label="数字慧道展览展示有限公司官网首页">
+        <img src={logo} alt="数字慧道展览展示有限公司官网" />
       </AppLink>
 
       <nav className="desktop-nav" aria-label="主导航">

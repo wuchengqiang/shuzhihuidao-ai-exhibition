@@ -1,4 +1,5 @@
 export const BRAND = {
+  websiteName: "数字慧道展览展示有限公司官网",
   displayName: "数字慧道",
   companyName: "四川数字慧道展览展示有限公司",
   platformName: "修远苍擎 AI 展览展示云平台",

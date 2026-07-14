@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="section-wrap site-footer__grid">
         <div>
-          <strong>{BRAND.displayName}</strong>
+          <strong>{BRAND.websiteName}</strong>
           <span>{BRAND.positioning}</span>
         </div>
         <nav aria-label="页脚导航">

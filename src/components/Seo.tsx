@@ -1,8 +1,10 @@
 import { useEffect } from 'react';
+import { BRAND } from '../config/brand';
 
 export function Seo({ title, description }: { title: string; description: string }) {
   useEffect(() => {
-    document.title = `${title}｜数字慧道`;
+    const fullTitle = title === BRAND.websiteName ? title : `${title}｜${BRAND.websiteName}`;
+    document.title = fullTitle;
     const setMeta = (selector: string, attribute: string, value: string) => {
       let element = document.head.querySelector<HTMLMetaElement>(selector);
       if (!element) { element = document.createElement('meta'); document.head.append(element); }
@@ -10,7 +12,7 @@ export function Seo({ title, description }: { title: string; description: string
       element.content = value;
     };
     setMeta('meta[name="description"]', 'name', description);
-    setMeta('meta[property="og:title"]', 'property', `${title}｜数字慧道`);
+    setMeta('meta[property="og:title"]', 'property', fullTitle);
     setMeta('meta[property="og:description"]', 'property', description);
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.append(canonical); }

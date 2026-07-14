@@ -18,6 +18,7 @@ import About from './components/About';
 import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
 import { Seo } from './components/Seo';
+import { BRAND } from './config/brand';
 import { useRoute } from './router';
 const RoutePage = lazy(() => import('./pages/Pages'));
 
@@ -25,7 +26,7 @@ export default function App() {
   const route = useRoute();
   const home = <><Hero /><CorePositioning /><TraditionalBusiness /><Cases /><Platform /><DigitalHuman /><SmartLinkage /><ServiceProcess /><Qualifications /><About /><FinalCTA /></>;
   const pageMeta = route.name === 'home'
-    ? { title: '文博空间与 AI 智能展陈', description: '数字慧道提供展馆空间建设、AI 智能展陈、数字人讲解与设备联动的一体化服务。' }
+    ? { title: BRAND.websiteName, description: '数字慧道提供展馆空间建设、AI 智能展陈、数字人讲解与设备联动的一体化服务。' }
     : route.name === 'spaces' ? { title: '展馆与空间', description: '以策划、空间、内容和施工实施构建可长期运营的展馆体验。' }
     : route.name === 'smart' ? { title: '智能展陈', description: '通过内容管理、AI 处理与设备集成构建协同运行的智能展厅。' }
     : route.name === 'digitalHuman' ? { title: 'AI 数字人', description: '以数字人、知识库、语音交互与设备联动构建展厅智能入口。' }
