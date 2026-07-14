@@ -24,6 +24,7 @@
 }
 
 * { box-sizing: border-box; }
+h1, h2, h3, p { min-width: 0; overflow-wrap: anywhere; }
 html { background: var(--ink-950); scroll-padding-top: 88px; }
 body { margin: 0; min-width: 320px; overflow-x: hidden; background: var(--ink-950); color: var(--text); font-weight: 400; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 body, button, input, textarea { font: inherit; }
@@ -120,9 +121,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .page-hero--platform .page-hero__visual img { object-fit: cover; object-position: center; filter: brightness(1.32) saturate(1.1) contrast(.96); }
 .page-hero--platform .section-wrap { display: grid; justify-items: end; }
 .page-hero--platform .micro-label, .page-hero--platform h1, .page-hero--platform p, .page-hero--platform .page-hero__actions { width: min(46%, 680px); }
-.page-hero--platform h1 { font-size: clamp(52px, 5.6vw, 92px); }
+.page-hero--platform h1 { font-size: clamp(48px, 4.7vw, 78px); white-space: pre-line; }
 .page-hero--platform .page-hero__actions { margin-top: 42px; }
 .page-hero--digitalHuman .page-hero__visual img { object-position: center; filter: brightness(1.25) saturate(1.06); }
+.page-hero--digitalHuman h1 { max-width: min(54%, 760px); font-size: clamp(48px, 5.1vw, 82px); }
+.page-hero--digitalHuman p, .page-hero--digitalHuman .page-hero__actions { max-width: min(48%, 620px); }
 .page-hero .micro-label { color: var(--cyan); }
 .page-hero h1 { max-width: 1050px; margin: 28px 0; font-size: clamp(52px, 8vw, 124px); font-weight: 300; letter-spacing: -.024em; line-height: 1.04; text-shadow: 0 2px 1px rgba(255,255,255,.1), 0 13px 34px rgba(0,0,0,.44), 18px 2px 46px rgba(100,205,234,.14), -14px 0 40px rgba(221,201,173,.08); }
 .page-hero p { max-width: 660px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.9; text-shadow: 0 4px 18px rgba(0,0,0,.42); }
@@ -422,6 +425,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
   .page-hero--platform .page-hero__visual img { object-fit: cover; object-position: center; }
   .page-hero--platform .section-wrap { display: block; }
   .page-hero--platform .micro-label, .page-hero--platform h1, .page-hero--platform p, .page-hero--platform .page-hero__actions { width: auto; }
+  .page-hero--digitalHuman h1, .page-hero--digitalHuman p, .page-hero--digitalHuman .page-hero__actions { max-width: none; }
   .page-hero--digitalHuman .page-hero__visual img { object-position: 72% center; }
   .page-hero h1 { font-size: 54px; }
   .case-detail { padding: 110px 0; }
