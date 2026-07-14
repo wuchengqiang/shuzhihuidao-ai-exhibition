@@ -120,7 +120,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .page-hero--platform .page-hero__visual img { object-fit: contain; filter: brightness(1.38) saturate(1.12) contrast(.95); }
 .page-hero--digitalHuman .page-hero__visual img { object-position: center; filter: brightness(1.25) saturate(1.06); }
 .page-hero .micro-label { color: var(--cyan); }
-.page-hero h1 { max-width: 1050px; margin: 28px 0; font-size: clamp(52px, 8vw, 124px); font-weight: 400; letter-spacing: -.028em; line-height: 1.02; text-shadow: 0 10px 32px rgba(0,0,0,.38); }
+.page-hero h1 { max-width: 1050px; margin: 28px 0; font-size: clamp(52px, 8vw, 124px); font-weight: 300; letter-spacing: -.024em; line-height: 1.04; text-shadow: 0 2px 1px rgba(255,255,255,.1), 0 13px 34px rgba(0,0,0,.44), 18px 2px 46px rgba(100,205,234,.14), -14px 0 40px rgba(221,201,173,.08); }
 .page-hero p { max-width: 660px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.9; text-shadow: 0 4px 18px rgba(0,0,0,.42); }
 .page-hero__actions { margin-top: 42px; }
 .case-detail { padding: 150px 0 180px; color: var(--ink-950); }
@@ -139,8 +139,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-
 .hero-scroll { position: absolute; right: 42px; bottom: 34px; z-index: 3; display: flex; align-items: center; gap: 12px; color: rgba(245,246,244,.4); font-size: 9px; letter-spacing: .18em; }
 .hero-scroll svg { width: 15px; }
 
-.hero-content h1, .page-hero h1, .case-detail__header h1, .exhibit-heading h2, .space-field h3, .business-piece__caption h3, .case-story__copy h3, .platform-chapter__copy h3, .digital-human-copy h2, .qualification-row h3, .about-copy h2, .final-invitation h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.028em; text-wrap: balance; }
-.hero-content h1 { letter-spacing: -.035em; line-height: 1.02; text-shadow: 0 10px 34px rgba(0,0,0,.34); }
+.hero-content h1, .page-hero h1, .case-detail__header h1, .exhibit-heading h2, .space-field h3, .business-piece__caption h3, .case-story__copy h3, .platform-chapter__copy h3, .digital-human-copy h2, .qualification-row h3, .about-copy h2, .final-invitation h2 { font-family: var(--font-display); font-weight: 300; letter-spacing: -.024em; text-wrap: balance; text-shadow: 0 1px 0 rgba(255,255,255,.08), 0 14px 30px rgba(2,9,15,.16); }
+.hero-content h1 { letter-spacing: -.03em; line-height: 1.04; text-shadow: 0 2px 1px rgba(255,255,255,.12), 0 14px 38px rgba(0,0,0,.42), 22px 4px 58px rgba(100,205,234,.18), -18px 2px 52px rgba(221,201,173,.1); }
+.hero-content h1 span { text-shadow: 0 0 18px rgba(117,242,244,.24), 0 12px 32px rgba(0,0,0,.38); }
+.page-hero h1 { text-shadow: 0 2px 1px rgba(255,255,255,.1), 0 13px 34px rgba(0,0,0,.44), 18px 2px 46px rgba(100,205,234,.14), -14px 0 40px rgba(221,201,173,.08); }
 
 /* Shared section headings */
 .exhibit-heading { padding-top: clamp(110px, 13vw, 210px); display: grid; grid-template-columns: 230px 1fr; gap: 48px; }
