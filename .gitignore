@@ -9,3 +9,5 @@ coverage/
 !.env.example
 materials/pdf/
 tmp/
+__pycache__/
+*.py[cod]
